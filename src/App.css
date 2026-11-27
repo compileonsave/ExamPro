@@ -103,6 +103,10 @@
   color: #fff;
 }
 
+.home-exam-link {
+  text-decoration: none;
+}
+
 .exam-heading {
   display: flex;
   align-items: end;
@@ -706,6 +710,10 @@
   .btn-reset {
     padding: 7px 10px;
     font-size: 12px;
+  }
+
+  .home-exam-link {
+    display: none;
   }
 
   .exam-heading {

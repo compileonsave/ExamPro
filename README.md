@@ -1,6 +1,6 @@
 # Claude Certification Practice
 
-A personal React practice app for the Claude Certified Associate Foundations exam. It presents one question at a time, supports single- and multiple-answer questions, reveals feedback after submission, tracks correct and incorrect submissions, and saves attempt progress in the current browser.
+A personal React practice app for certification exam practice. The home page is a landing page for the exam library, currently featuring the Claude Certified Associate - Foundations exam. The exam presents one question at a time, supports single- and multiple-answer questions, reveals feedback after submission, tracks correct and incorrect submissions, and saves attempt progress in the current browser.
 
 ## Run locally
 
@@ -10,6 +10,15 @@ npm run dev
 ```
 
 Run `npm run lint` and `npm run build` to validate the app.
+
+## App structure
+
+- `src/App.jsx` handles navigation between the home page and exam route.
+- `src/components/HomePage.jsx` provides the exam library landing page.
+- `src/components/ExamPage.jsx` composes the exam header, progress card, question card, and navigator.
+- `src/hooks/useExamProgress.js` manages exam state and browser storage.
+
+The Claude exam is available at `#/exam/claude-foundations`; use the brand or **All exams** link to return home.
 
 ## Question bank
 
